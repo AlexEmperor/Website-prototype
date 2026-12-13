@@ -567,3 +567,15 @@ C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.buildM
 C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WEBtest.props
 C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\WEBtest.csproj.CopyComplete
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\appsettings.Development.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\appsettings.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\log20260104.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260104.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260105.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260106.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260122.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260129.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260203.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\WEBtest.deps.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\WEBtest.runtimeconfig.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\WEBtest.staticwebassets.endpoints.json
