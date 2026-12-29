@@ -74,6 +74,8 @@ namespace WEBtest.Models
         public int? Cancelled { get; set; } = 0;
 
 
+        [Display(Name = "Архив", Prompt = "Архив")]
+        public bool Arhive { get; set; } = false;
 
 
         [ValidateNever]

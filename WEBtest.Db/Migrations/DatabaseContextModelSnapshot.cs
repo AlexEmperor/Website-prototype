@@ -309,6 +309,9 @@ namespace WEBtest.Db.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
+                    b.Property<bool>("Arhive")
+                        .HasColumnType("boolean");
+
                     b.Property<string>("Article")
                         .HasColumnType("text");
 
@@ -347,9 +350,6 @@ namespace WEBtest.Db.Migrations
 
                     b.Property<int?>("FurnitureOrderId")
                         .HasColumnType("integer");
-
-                    b.Property<byte[]>("Jpeg")
-                        .HasColumnType("bytea");
 
                     b.Property<int?>("Margin_FBO1")
                         .HasColumnType("integer");

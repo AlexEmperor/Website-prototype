@@ -39,6 +39,7 @@
 
         public int? Margin_FBS1 { get; set; }
 
+        public bool Arhive { get; set; }
 
         public int? FurnitureOrderId { get; set; }
 

@@ -560,13 +560,6 @@ C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Work
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\System.Formats.Asn1.dll
-C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.WEBtest.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.build.WEBtest.props
-C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WEBtest.props
-C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WEBtest.props
-C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets.pack.json
-C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\WEBtest.csproj.CopyComplete
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\appsettings.Development.json
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\appsettings.json
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\log20260104.json
@@ -579,3 +572,10 @@ C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\Logs\log20260203.json
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\WEBtest.deps.json
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\WEBtest.runtimeconfig.json
 C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\publish\WEBtest.staticwebassets.endpoints.json
+C:\Git\Website-prototype\WEBtest\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.WEBtest.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.build.WEBtest.props
+C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WEBtest.props
+C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WEBtest.props
+C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Git\Website-prototype\WEBtest\obj\Debug\net8.0\WEBtest.csproj.CopyComplete
